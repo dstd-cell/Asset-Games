@@ -2,5 +2,54 @@
   "schemaVersion": "1.0.0",
   "library": "Asset-Games",
   "description": "Shared game asset catalog for DriftWorld and other projects.",
-  "assets": []
+  "assets": [
+    {
+      "id": "mazda-rx7-tuned",
+      "name": "Mazda RX-7 Tuned",
+      "category": "vehicles/mazda",
+      "format": "glb",
+      "url": "https://github.com/dstd-cell/Asset-Games/releases/download/vehicles-v1/mazda_rx-7_tuned.glb",
+      "version": "vehicles-v1",
+      "fileSizeBytes": 21389256,
+      "author": "Not provided",
+      "source": "User-uploaded asset; original source not provided",
+      "license": "UNVERIFIED - permission required"
+    },
+    {
+      "id": "nissan-s15-drift-free",
+      "name": "Nissan S15 Drift Free",
+      "category": "vehicles/nissan",
+      "format": "glb",
+      "url": "https://github.com/dstd-cell/Asset-Games/releases/download/vehicles-v1/nissan_s15_drift_free.glb",
+      "version": "vehicles-v1",
+      "fileSizeBytes": 29425104,
+      "author": "Not provided",
+      "source": "User-uploaded asset; original source not provided",
+      "license": "UNVERIFIED - permission required"
+    },
+    {
+      "id": "nissan-silvia-s15-custom-1",
+      "name": "Nissan Silvia S15 Custom 1",
+      "category": "vehicles/nissan",
+      "format": "glb",
+      "url": "https://github.com/dstd-cell/Asset-Games/releases/download/vehicles-v1/nissan_silvia_s15_custom1.glb",
+      "version": "vehicles-v1",
+      "fileSizeBytes": 20501024,
+      "author": "Not provided",
+      "source": "User-uploaded asset; original source not provided",
+      "license": "UNVERIFIED - permission required"
+    },
+    {
+      "id": "nissan-silvia-s15-custom-2",
+      "name": "Nissan Silvia S15 Custom 2",
+      "category": "vehicles/nissan",
+      "format": "glb",
+      "url": "https://github.com/dstd-cell/Asset-Games/releases/download/vehicles-v1/nissan_silvia_s15_custom2.glb",
+      "version": "vehicles-v1",
+      "fileSizeBytes": 34278456,
+      "author": "Not provided",
+      "source": "User-uploaded asset; original source not provided",
+      "license": "UNVERIFIED - permission required"
+    }
+  ]
 }
